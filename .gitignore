@@ -12,3 +12,6 @@ npm-debug.log*
 .vscode/
 *.iml
 .DS_Store
+
+# Local session tooling
+.claude/
