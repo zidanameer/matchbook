@@ -1,0 +1,49 @@
+:root {
+  --bg: #0b0e14;
+  --panel: #11151d;
+  --panel-inset: #0d1118;
+  --border: #1d2432;
+  --border-strong: #2e3950;
+  --text: #dbe2ef;
+  --text-dim: #64708a;
+  --green: #2dd674;
+  --red: #ff5d5d;
+  --amber: #f0b34e;
+  --accent: #4e9cff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'SF Mono', ui-monospace, 'Cascadia Code', 'JetBrains Mono', Menlo, monospace;
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+}
+
+.panel-title {
+  padding: 0.5rem 0.6rem 0.4rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-dim);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 3px;
+}
