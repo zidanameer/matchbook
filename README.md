@@ -10,6 +10,8 @@ against a moving market.
 This is the machinery that sits at the heart of real exchanges (NASDAQ, LSE,
 Binance) — not another CRUD app.
 
+![MatchBook terminal](docs/terminal.png)
+
 ```
 Angular 19 terminal  ⇄  REST (order entry)  ⇄  Spring Boot 3 / Java 21
         ⇡  STOMP over WebSocket (market data stream)  ⇣
