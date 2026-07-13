@@ -1,0 +1,27 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: matchbook-server
+
+matchbook:
+  simulation:
+    enabled: true
+  instruments:
+    - symbol: ACME
+      name: Acme Industrial Co.
+      reference-price: 142.50
+    - symbol: GLXY
+      name: Galaxy Dynamics
+      reference-price: 87.20
+    - symbol: NOVA
+      name: Nova Semiconductors
+      reference-price: 412.75
+    - symbol: QNTM
+      name: Quantum Freight Lines
+      reference-price: 23.85
+
+logging:
+  level:
+    io.matchbook: INFO
